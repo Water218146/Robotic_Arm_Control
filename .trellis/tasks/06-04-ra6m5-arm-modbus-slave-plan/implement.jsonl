@@ -1,0 +1,2 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend/Firmware guideline index for this RA6M5 Modbus slave task."}
+{"file": ".trellis/spec/backend/embedded-firmware-contract.md", "reason": "Hard protocol, architecture, register map, and review-gate constraints for Robotic_Arm_Control firmware."}

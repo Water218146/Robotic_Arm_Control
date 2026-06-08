@@ -1,0 +1,2 @@
+{"file": ".trellis/spec/backend/index.md", "reason": "Backend/Firmware guideline index for verification."}
+{"file": ".trellis/spec/backend/embedded-firmware-contract.md", "reason": "Verify implementation against Modbus slave contract, register map, unified control layer, and required user review gate."}
